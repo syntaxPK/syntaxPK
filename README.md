@@ -53,5 +53,18 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 #
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake-dark.svg"
+    />
+  </picture>
 </div>
