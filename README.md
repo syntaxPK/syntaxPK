@@ -5,16 +5,18 @@
   </a>
 </div>
 
-
 #
 
-Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Engenharia de Software na FIAP. Sou apaixonado por tecnologia, curioso sobre Hardware, sempre buscando aprender coisas novas e evoluir como desenvolvedor.
-
-#
-
-<div align="center">
-  <img src="./green.gif" width="100%" alt="Patrick's animation" />
-</div>
+<table>
+  <tr>
+    <td width="60%" valign="center">
+      Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Engenharia de Software na FIAP. Sou apaixonado por tecnologia, curioso sobre Hardware, sempre buscando aprender coisas novas e evoluir como desenvolvedor.
+    </td>
+    <td width="40%" align="center">
+      <img src="./green.gif" width="350" alt="Patrick's animation" />
+    </td>
+  </tr>
+</table>
 
 #
 
@@ -29,8 +31,6 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 <a href="https://www.linkedin.com/in/patrick-canuto-1632422bb/">
   <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
-#
 
 ### My Stack ~
 
@@ -49,8 +49,6 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" />
 </p>
 
-#
-
 ### GitHub Stats
 
 <div align="center">
@@ -58,8 +56,6 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syntaxPK&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
 </div>
-
-#
 
 <div align="center">
   <picture>
