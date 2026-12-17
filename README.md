@@ -13,7 +13,7 @@
       Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Engenharia de Software na FIAP. Sou apaixonado por tecnologia, curioso sobre Hardware, sempre buscando aprender coisas novas e evoluir como desenvolvedor.
     </td>
     <td width="40%" align="center">
-      <img src="./redcenter (2).gif" width="350" alt="Patrick's animation" />
+      <img src="./thewrldisyours.gif" width="350" alt="Patrick's animation" />
     </td>
   </tr>
 </table>
