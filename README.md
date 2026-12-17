@@ -23,6 +23,12 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 <a href="https://github.com/syntaxPK">
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+<a href="mailto:patrickcanuto8@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/patrick-canuto-1632422bb/">
+  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 #
 
