@@ -52,7 +52,7 @@
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=syntaxPK&show_icons=true&locale=pt-br&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&custom_title=My%20GitHub%20Statistics" />
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syntaxPK&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
+  <img height="180em" src="https://github-readme-stats-drab-gamma-65.vercel.app/api/top-langs/?username=syntaxPK&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" />
 </div>
 
 <div align="center">
