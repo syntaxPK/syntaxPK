@@ -10,7 +10,7 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 #
 
 <div align="center">
-  <img src="./src/green.gif" width="100%" alt="My animation" />
+  <img src="./src/green.gif" width="100%" alt="Animation" />
 </div>
 
 #
@@ -53,5 +53,5 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 #
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/syntaxPK/syntaxPK/output/github-contribution-grid-snake.svg" />
 </div>
