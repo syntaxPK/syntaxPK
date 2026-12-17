@@ -13,7 +13,7 @@ Me chamo Patrick, tenho 20 anos e moro em São Paulo - SP. Atualmente curso Enge
 #
 
 <div align="center">
-  <img src="./src/green.gif" width="100%" alt="Animation" />
+  <img src="./green.gif" width="100%" alt="Patrick's animation" />
 </div>
 
 #
